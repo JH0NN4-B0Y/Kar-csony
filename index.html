@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="kari.css">
+    <title>Karácsony</title>
+</head>
+<body>
+    <div class="header" id="teto">
+        <div class="cim">
+            <h1>Karácsony</h1>
+        </div>
+        <nav class="menu">
+            <a href="#fooldal">Főoldal</a>
+            <a href="#tortenet">Története</a>
+            <a href="#forras">Forrás</a>
+        </nav>
+    </div>
+    <div class="tartalom container my-5">
+        <div class="row align-items-center">
+            <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+                <h2 id="fooldal">Kellemes Ünnepeket!</h2>
+                <div class="d-flex align-items-start gap-3"></div>
+                <p class="lead mb-0">
+                    <q>Ne stresszeljük halálra magunkat az ünnepek miatt! Nem kell lefőzni még a negyedik ételt is, nem kell az ötödik ajándékot megvenni. Ne egy túlstresszelt állapotban érkezzünk meg a karácsonyi ebédlőasztalokhoz! Akkor képesek leszünk majd figyelni és türelemmel lenni akkor is, ha a másik fél esetleg egy kicsit lassabban beszél, esetleg egy kicsit körülményesebben fogalmaz. De ott van valami fontos, megismerendő élettapasztalat, amit máskor amúgy sem lehetne kipiszkálni. Az idő véges, úgyhogy használjuk ki, ameddig még lehet!</q>
+                </p>
+                <span class="fw-semibold text-nowrap">-Gulyás Márton</span>
+                <p class="fs-5 felkover dolt">
+                    Oldalamon bemutatom a karácsony történetét, hagyományait
+                    és különleges szokásait.
+                </p>
+            </div>
+            <div class="col-12 col-lg-6">
+                <div class="row g-3">
+                    <div class="col-6">
+                        <img src="karacsonyi1.jpg"
+                             class="img-fluid rounded shadow"
+                             alt="Karácsonyi kép">
+                    </div>
+                    <div class="col-6">
+                        <img src="karacsonyi2.jpg"
+                             class="img-fluid rounded shadow"
+                             alt="Karácsonyi kép">
+                    </div>
+                    <div class="col-12">
+                        <img src="karacsonyi3.jpg"
+                             class="img-fluid rounded shadow"
+                             alt="Karácsonyi kép">
+                    </div>
+                </div>
+            </div>
+    
+        </div>
+    </div>
+    <section class="container my-5">
+        <h2 class="szoveg text-center mb-4 xmas-section-title" id="tortenet">A karácsony története</h2>
+    
+        <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm story-card" data-img="karacsonyi4.png">
+                    <div class="card-body">
+                        <h5 class="card-title">Ókor</h5>
+                        <p class="card-text">
+                            A mai karácsonyi ünnep szellemiségéhez és jellegéhez hasonló ünnepek már a kereszténység elterjedése előtt, az ókorban is léteztek. <br>A téli napforduló környéke a legtöbb vallásban és kultúrában fontos időpont, kezdetben a Nap vagy a természet újjászületésének ünnepe volt. <br>Később erre az időpontra esett Ozirisz, Iuppiter, Pluto és Nimród ünnepe, a germán jul és a római szaturnália.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm story-card" data-img="karacsonyi5.png">
+                    <div class="card-body">
+                        <h5 class="card-title">Keresztény hagyomány</h5>
+                        <p class="card-text">
+                            A keresztény ünnep magába olvasztotta a korábbi pogány ünnepek egyes elemeit (erre még ma is számos népszokás emlékeztet). Különösen fontos ilyen szempontból a Mithrász-kultusz, ami sokáig a kereszténység fő vetélytársa volt. Mithrászt a Nappal hozták kapcsolatba; egyes feltételezések szerint Jézus későbbi alakját jelentős részben róla mintázták (pl. szűztől születés, megváltó szerepe, december 25-i ünnepe stb.).
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm story-card" data-img="karacsonyi6.png">
+                    <div class="card-body">
+                        <h5 class="card-title">Magyar szokások</h5>
+                        <p class="card-text">
+                            Magyarországon a karácsonyhoz számos népszokás
+                            kapcsolódik, mint például a betlehemezés, a családi ebéd jól ismert és megszokott menü sorral, illetve a kántálás.
+                        </p>
+                    </div>
+                </div>
+            </div>
+    
+        </div>
+        <div class="text-center mt-5">
+            <img id="storyImage"
+                 src="karacsonyi4.png"
+                 class="img-fluid rounded shadow"
+                 alt="Karácsonyi történet kép">
+        </div>
+    </section>
+    
+    <script>
+        const cards = document.querySelectorAll('.story-card');
+        const image = document.getElementById('storyImage');
+    
+        cards.forEach(card => {
+            card.addEventListener('click', () => {
+                const imgSrc = card.getAttribute('data-img');
+    
+                image.style.opacity = 0;
+    
+                setTimeout(() => {
+                    image.src = imgSrc;
+                    image.style.opacity = 1;
+                }, 200);
+            });
+        });
+    </script>
+    
+</body>
+<footer id="forras" class="py-4 mt-5">
+    <div class="container text-center">
+        <h5 class="link">Forrás</h5>
+        <p class="mb-1">
+            <a class="link" href="https://hu.wikipedia.org/wiki/Karácsony_Magyarországon" target="_blank" rel="noopener noreferrer">Wikipédia - Karácsony Magyarországon</a>
+        </p>
+    </div>
+    <a href="#teto" class="back-to-top" title="Vissza az oldal tetejére">⬆</a>
+</footer>
+</html>
